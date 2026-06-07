@@ -1,0 +1,26 @@
+{
+  "name": "playright-test",
+  "version": "1.0.0",
+  "description": "Projeto de automação de testes E2E com Playwright, TypeScript e integração MCP para agentes de IA",
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "test:auth": "playwright test tests/e2e/auth",
+    "test:cart": "playwright test tests/e2e/cart",
+    "test:checkout": "playwright test tests/e2e/checkout",
+    "install:browsers": "playwright install chromium"
+  },
+  "keywords": ["playwright", "automation", "e2e", "typescript", "mcp"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.7.2"
+  }
+}

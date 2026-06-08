@@ -34,7 +34,7 @@ Garantir a qualidade funcional das principais jornadas do usuário na plataforma
 
 ```bash
 # 1. Clone o repositório
-git clone <url-do-repositorio>
+git clone https://github.com/rafaorleaes/playright-test.git
 cd playright-test
 
 # 2. Instale as dependências
